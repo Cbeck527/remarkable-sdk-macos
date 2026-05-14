@@ -1,0 +1,8 @@
+.direnv/
+.remarkable-vm/
+build/
+CMakeFiles/
+.cache/
+compile_commands.json
+result
+result-*

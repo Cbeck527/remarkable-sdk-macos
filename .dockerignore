@@ -1,0 +1,7 @@
+.git/
+.direnv/
+.remarkable-vm/
+build/
+result
+result-*
+.DS_Store
